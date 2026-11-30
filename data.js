@@ -397,6 +397,18 @@ const messages = [
     image: "images/no_image_today.jpg"
   },
   {
+    date: "2026-03-06",
+    mood: "",
+    text: "I hope you know that seeing your name pop up on my phone makes my day every single time :) I love you <3",
+    image: ""
+  },
+  {
+    date: "2026-03-07",
+    mood: "",
+    text: "You are so pretty it is actually unfair. I am not complaining at all tho :) I love you <3",
+    image: ""
+  },
+  {
     date: "2026-03-08",
     mood: "",
     text: "You are absolutely stunning and an incredible woman. I would marry you tomorrow if you'd let me. I apologize for the break in between the last message and today's, I should've brought my macbook with me! Marry me? <3",
@@ -600,6 +612,12 @@ const messages = [
     text: "You are the most amazing thing to ever happen to me. You're just so cool and it's utterly baffling :) LOVE YOU LOTS <3",
     image: ""
   },  
+  {
+    date: "2026-04-11",
+    mood: "",
+    text: "I just want you to know how much happier I am with you in my life. I am so glad I get to love you :) I love you <3",
+    image: ""
+  },
   {
     date: "2026-04-12",
     mood: "",
@@ -955,11 +973,41 @@ const messages = [
     image: ""
   },  
   {
+    date: "2026-06-10",
+    mood: "",
+    text: "I could spend an entire day doing absolutely nothing with you and still have the best day ever :) I love you Genesis <3",
+    image: ""
+  },
+  {
+    date: "2026-06-11",
+    mood: "",
+    text: "I think we should just hangout forever. I don't see any issues with this plan :) I love you Genesis <3",
+    image: ""
+  },
+  {
+    date: "2026-06-12",
+    mood: "",
+    text: "You are so incredibly beautiful and I am never gonna get tired of telling you that :) I love you Genesis <3",
+    image: ""
+  },
+  {
+    date: "2026-06-13",
+    mood: "",
+    text: "I hope your day is going amazing! Just your daily reminder that you have a boyfriend who thinks the entire world of you :) I love you Genesis <3",
+    image: ""
+  },
+  {
     date: "2026-06-14",
     mood: "",
     text: "Alright, after a brief hiatus notes are back. I apologize for the delay but we were on break and I was giving it time. Anyways, I had a lot of fun last night and I can't wait to see you again. I love you so much <3",
     image: ""
   },  
+  {
+    date: "2026-06-15",
+    mood: "",
+    text: "9 MONTHS WITH YOU! I am so glad that I get to do life with you and I can't wait for all the time we have ahead of us :) I love you Genesis <3",
+    image: ""
+  },
   {
     date: "2026-06-16",
     mood: "",
@@ -1894,6 +1942,78 @@ const messages = [
     date: "2026-11-18",
     mood: "",
     text: "8 DAYS! Also sorry the notes were stuck on the 8th for a minute, I'm all caught up now and I'm not falling behind again. You deserve better than that :) I love you Genesis <3",
+    image: ""
+  },
+  {
+    date: "2026-11-19",
+    mood: "",
+    text: "7 DAYS UNTIL THANKSGIVING! I think time needs to start moving a little faster bc I am getting very impatient :) I love you Genesis <3",
+    image: ""
+  },
+  {
+    date: "2026-11-20",
+    mood: "",
+    text: "You are genuinely my favorite person to bother and I hope you know that this is a permanent thing :) I love you Genesis <3",
+    image: ""
+  },
+  {
+    date: "2026-11-21",
+    mood: "",
+    text: "I miss you so much. I would take even like 10 minutes with you rn and be the happiest man in the world :) I love you Genesis <3",
+    image: ""
+  },
+  {
+    date: "2026-11-22",
+    mood: "",
+    text: "I hope you know how incredibly proud I am of you and everything you are doing. I am always rooting for you :) I love you Genesis <3",
+    image: ""
+  },
+  {
+    date: "2026-11-23",
+    mood: "",
+    text: "How is it already Monday again?? I vote we just skip the rest of the week and go to Thanksgiving :) I love you Genesis <3",
+    image: ""
+  },
+  {
+    date: "2026-11-24",
+    mood: "",
+    text: "2 DAYS UNTIL THANKSGIVING!! I am so ready for a break from school and to spend more time with you :) I love you Genesis <3",
+    image: ""
+  },
+  {
+    date: "2026-11-25",
+    mood: "",
+    text: "I am so excited for tomorrow! You are the thing I am most thankful for this year btw :) I love you Genesis <3",
+    image: ""
+  },
+  {
+    date: "2026-11-26",
+    mood: "",
+    text: "HAPPY THANKSGIVING!! Out of everything I have to be thankful for, you are by far at the top of the list. I am so lucky to have you :) I love you Genesis <3",
+    image: ""
+  },
+  {
+    date: "2026-11-27",
+    mood: "",
+    text: "Ngl one day of saying how thankful I am for you is not nearly enough so you get to hear it again today :) I love you Genesis <3",
+    image: ""
+  },
+  {
+    date: "2026-11-28",
+    mood: "",
+    text: "I hope we get to spend a lot more time together over winter break. I wanna make the most of every minute I get with you :) I love you Genesis <3",
+    image: ""
+  },
+  {
+    date: "2026-11-29",
+    mood: "",
+    text: "Christmas is getting closer and I am lowkey more excited to spend time with you than I am for Christmas itself :) I love you Genesis <3",
+    image: ""
+  },
+  {
+    date: "2026-11-30",
+    mood: "",
+    text: "Last day of November already which is absolutely insane. I can't wait until we're done with finals and can finally relax for a little bit :) I love you Genesis <3",
     image: ""
   }
 ];
