@@ -2015,5 +2015,11 @@ const messages = [
     mood: "",
     text: "Last day of November already which is absolutely insane. I can't wait until we're done with finals and can finally relax for a little bit :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-01",
+    mood: "",
+    text: "HAPPY DECEMBER!! I hope you know getting to love you is still my favorite part of every month :) I love you Genesis <3",
+    image: ""
   }
 ];
