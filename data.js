@@ -2021,5 +2021,11 @@ const messages = [
     mood: "",
     text: "HAPPY DECEMBER!! I hope you know getting to love you is still my favorite part of every month :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-02",
+    mood: "",
+    text: "I hope you know that even on the most boring days, I could do absolutely nothing with you and still have the best time :) I love you Genesis <3",
+    image: ""
   }
 ];
