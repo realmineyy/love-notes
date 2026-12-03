@@ -2027,5 +2027,11 @@ const messages = [
     mood: "",
     text: "I hope you know that even on the most boring days, I could do absolutely nothing with you and still have the best time :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-03",
+    mood: "",
+    text: "I am so ready to be done with this semester ngl. I just wanna spend time with my beautiful girlfriend and not have to think about school for a little bit :) I love you Genesis <3",
+    image: ""
   }
 ];
