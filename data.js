@@ -2033,5 +2033,11 @@ const messages = [
     mood: "",
     text: "I am so ready to be done with this semester ngl. I just wanna spend time with my beautiful girlfriend and not have to think about school for a little bit :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-04",
+    mood: "",
+    text: "I hope you know how happy it makes me that I get to call you my girlfriend. I definitely got the better end of that deal :) I love you Genesis <3",
+    image: ""
   }
 ];
