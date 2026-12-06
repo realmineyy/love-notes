@@ -2045,5 +2045,11 @@ const messages = [
     mood: "",
     text: "I really hope you know that as much as I love teasing you, I love making you smile even more :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-06",
+    mood: "",
+    text: "I think one of my favorite things about us is how easily you can make me laugh. I hope I get to laugh with you for a very long time :) I love you Genesis <3",
+    image: ""
   }
 ];
