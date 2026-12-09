@@ -2063,5 +2063,11 @@ const messages = [
     mood: "",
     text: "Ngl one of the best parts of being with you is that I can be completely myself around you. I hope you always feel the same way with me :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-09",
+    mood: "",
+    text: "I wanna be the person you can tell every little random thing to. I love hearing about your day, even the parts you think are boring :) I love you Genesis <3",
+    image: ""
   }
 ];
