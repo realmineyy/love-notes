@@ -2069,5 +2069,17 @@ const messages = [
     mood: "",
     text: "I wanna be the person you can tell every little random thing to. I love hearing about your day, even the parts you think are boring :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-10",
+    mood: "",
+    text: "It's honestly still kinda crazy to me that out of everybody in the world I got lucky enough to meet you :) I love you Genesis <3",
+    image: ""
+  },
+  {
+    date: "2026-12-11",
+    mood: "",
+    text: "Just so you know, I'm still gonna flirt with you like I'm trying to get you to date me :) I love you Genesis <3",
+    image: ""
   }
 ];
