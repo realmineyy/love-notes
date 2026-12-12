@@ -2081,5 +2081,11 @@ const messages = [
     mood: "",
     text: "Just so you know, I'm still gonna flirt with you like I'm trying to get you to date me :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-12",
+    mood: "",
+    text: "Ngl I wish there was a snooze button for saying bye to you. I'd hit it at least three times :) I love you Genesis <3",
+    image: ""
   }
 ];
