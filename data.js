@@ -2093,5 +2093,11 @@ const messages = [
     mood: "",
     text: "I love when one of us says something dumb and instead of being the reasonable one, the other one makes it worse :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-14",
+    mood: "",
+    text: "Ngl you’d make a grocery run fun. We’d probably forget half the list but at least we’d come home with good snacks :) I love you Genesis <3",
+    image: ""
   }
 ];
