@@ -2087,5 +2087,11 @@ const messages = [
     mood: "",
     text: "Ngl I wish there was a snooze button for saying bye to you. I'd hit it at least three times :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-13",
+    mood: "",
+    text: "I love when one of us says something dumb and instead of being the reasonable one, the other one makes it worse :) I love you Genesis <3",
+    image: ""
   }
 ];
