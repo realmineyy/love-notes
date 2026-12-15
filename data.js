@@ -2099,5 +2099,11 @@ const messages = [
     mood: "",
     text: "Ngl you’d make a grocery run fun. We’d probably forget half the list but at least we’d come home with good snacks :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-15",
+    mood: "",
+    text: "If you ever need someone to hype you up over something tiny, I volunteer. I can make a way bigger deal out of it than necessary :) I love you Genesis <3",
+    image: ""
   }
 ];
