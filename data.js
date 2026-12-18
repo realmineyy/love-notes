@@ -2105,5 +2105,23 @@ const messages = [
     mood: "",
     text: "If you ever need someone to hype you up over something tiny, I volunteer. I can make a way bigger deal out of it than necessary :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-16",
+    mood: "",
+    text: "Happy birthday Genesis :) I hope I made you feel even half as loved today as you make me feel all the time. I love you <3",
+    image: ""
+  },
+  {
+    date: "2026-12-17",
+    mood: "",
+    text: "Ngl I could be halfway through telling you a story and forget where I was going because I got distracted by how pretty you are :) I love you Genesis <3",
+    image: ""
+  },
+  {
+    date: "2026-12-18",
+    mood: "",
+    text: "Ngl “Reminders of You” is a pretty accurate name for our playlist. The problem is I hear songs that remind me of you even when it’s not on :) I love you Genesis <3",
+    image: ""
   }
 ];
