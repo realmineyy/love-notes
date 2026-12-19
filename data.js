@@ -2123,5 +2123,11 @@ const messages = [
     mood: "",
     text: "Ngl “Reminders of You” is a pretty accurate name for our playlist. The problem is I hear songs that remind me of you even when it’s not on :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-19",
+    mood: "",
+    text: "Ngl I’d give you the last bite of my dessert even if you said you didn’t want any when I ordered it :) I love you Genesis <3",
+    image: ""
   }
 ];
