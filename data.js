@@ -2129,5 +2129,11 @@ const messages = [
     mood: "",
     text: "Ngl I’d give you the last bite of my dessert even if you said you didn’t want any when I ordered it :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-20",
+    mood: "",
+    text: "I hope I’m still making you laugh when we’re old. By then I might get a laugh just trying to get off the couch :) I love you Genesis <3",
+    image: ""
   }
 ];
