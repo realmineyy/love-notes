@@ -2141,5 +2141,11 @@ const messages = [
     mood: "",
     text: "When something good happens, my first thought is usually “I gotta tell Genesis.” Then I get excited all over again just thinking about telling you :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-22",
+    mood: "",
+    text: "Ngl I think we'd look pretty cute in matching Christmas pajamas. I'd even let you pick the most ridiculous pair you could find :) I love you Genesis <3",
+    image: ""
   }
 ];
