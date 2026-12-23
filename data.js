@@ -2147,5 +2147,11 @@ const messages = [
     mood: "",
     text: "Ngl I think we'd look pretty cute in matching Christmas pajamas. I'd even let you pick the most ridiculous pair you could find :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-23",
+    mood: "",
+    text: "I wanna be the couple that makes hot chocolate and puts on a Christmas movie just to spend half of it talking instead of actually watching it :) I love you Genesis <3",
+    image: ""
   }
 ];
