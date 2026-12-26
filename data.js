@@ -2165,5 +2165,11 @@ const messages = [
     mood: "",
     text: "MERRY CHRISTMAS GENESIS!! You somehow make a random Tuesday feel like a holiday, so I hope today feels extra special for you :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-26",
+    mood: "",
+    text: "Ngl I wanna have a fridge covered in pictures of us someday, especially the ones where neither of us can keep a straight face :) I love you Genesis <3",
+    image: ""
   }
 ];
