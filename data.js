@@ -2171,5 +2171,11 @@ const messages = [
     mood: "",
     text: "Ngl I wanna have a fridge covered in pictures of us someday, especially the ones where neither of us can keep a straight face :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-27",
+    mood: "",
+    text: "I love how much I get to learn just from talking to you. You're so smart and I hope you never forget how much I admire that about you :) I love you Genesis <3",
+    image: ""
   }
 ];
