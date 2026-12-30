@@ -2189,5 +2189,11 @@ const messages = [
     mood: "",
     text: "I wanna do a puzzle with you sometime. I feel like you'd actually be good at it and I'd just be hiding pieces from you to be annoying :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2026-12-30",
+    mood: "",
+    text: "I wanna dance with you in the kitchen someday even if there's absolutely no reason to be dancing. I can't promise I'll be any good at it though :) I love you Genesis <3",
+    image: ""
   }
 ];
