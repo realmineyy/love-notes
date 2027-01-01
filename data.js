@@ -2195,5 +2195,11 @@ const messages = [
     mood: "",
     text: "I wanna dance with you in the kitchen someday even if there's absolutely no reason to be dancing. I can't promise I'll be any good at it though :) I love you Genesis <3",
     image: ""
+  },
+  {
+    date: "2027-01-01",
+    mood: "",
+    text: "HAPPY NEW YEAR GENESIS!! I can't wait to find out which random days this year end up being some of our favorite memories :) I love you Genesis <3",
+    image: ""
   }
 ];
